@@ -1,0 +1,65 @@
+// EDIT THIS FILE ONLY. The page builds itself from it.
+//
+// - The order of the cards on the page is the order in this list. Move a card up or down to change its position.
+// - A card with an empty url ("") is not shown. Fill in the url to show it.
+// - type "video" makes the big card with a picture. All other cards are the small ones.
+// - icon: a Font Awesome class, such as "fa-brands fa-youtube" or "fa-solid fa-heart". Find the names on
+//   https://fontawesome.com/search?ic=free (free icons only: brands and solid). One or two letters also work.
+// - socials is the row of small round icons under the bio. Its order is the order in the list, and an empty url hides one.
+// - color: the color of the round icon.
+window.MAGPIE = {
+  name: "Magpie Stories",
+  handle: "@magpiefanfic",
+  bio: "I'm rewriting Harry Potter with a girl Malfoy. All of it. It was meant to be ten minutes, and then bed.",
+  avatar: "img/avatar.jpg",
+  banner: "img/banner.jpg",
+
+  socials: [
+    { name: "YouTube", url: "https://www.youtube.com/@MagpieFanfic", icon: "fa-brands fa-youtube", color: "#d8402f" },
+    { name: "TikTok", url: "https://www.tiktok.com/@magpiefanfic", icon: "fa-brands fa-tiktok", color: "#1f8f88" },
+    { name: "Threads", url: "https://www.threads.com/@magpiefanfic", icon: "fa-brands fa-threads", color: "#3b3250" },
+    { name: "X", url: "https://x.com/magpiefanfic", icon: "fa-brands fa-x-twitter", color: "#1c1c1c" },
+    { name: "Patreon", url: "https://www.patreon.com/MagpieFanfic", icon: "fa-brands fa-patreon", color: "#e8833a" },
+  ],
+
+  cards: [
+    {
+      type: "video",
+      tag: "Start here",
+      title: "I was going to write her one scene",
+      text: "Now I'm rewriting all seven books. Video one, 14 minutes.",
+      url: "https://youtu.be/DuylL5yA44I",
+      image: "img/video-1.jpg",
+    },
+    {
+      title: "Patreon",
+      text: "Support the rewrite. It keeps me in toast.",
+      url: "https://www.patreon.com/MagpieFanfic",
+      icon: "fa-brands fa-patreon",
+      color: "#e8833a",
+    },
+    {
+      title: "YouTube",
+      text: "The long videos. Rules, a scoreboard, and scenes read aloud.",
+      url: "https://www.youtube.com/@MagpieFanfic",
+      icon: "fa-brands fa-youtube",
+      color: "#d8402f",
+    },
+    {
+      title: "TikTok",
+      text: "The loud one. Short clips at silly hours.",
+      url: "https://www.tiktok.com/@magpiefanfic",
+      icon: "fa-brands fa-tiktok",
+      color: "#1f8f88",
+    },
+    {
+      title: "Threads",
+      text: "The honest one. What I noticed at four in the morning.",
+      url: "https://www.threads.com/@magpiefanfic",
+      icon: "fa-brands fa-threads",
+      color: "#3b3250",
+    },
+  ],
+
+  footer: "Magpie Stories is a fan project. It is not connected to J.K. Rowling, Warner Bros. or HBO.",
+};

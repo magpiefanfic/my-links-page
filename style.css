@@ -1,0 +1,135 @@
+/* Colors and sizes. Change them here. */
+:root {
+  --bg: #f4c22f; /* the gold at the edge of the profile picture. Change it here and in "theme-color" in index.html */
+  --paper: #f6ecd2;
+  --ink: #1d1712;
+  --gold: #f2c230;
+  --radius: 16px;
+}
+
+* { box-sizing: border-box; }
+
+/* The same flat color on html and body, so the page looks the same when you scroll past its top or its end. */
+html { background: var(--bg); }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font: 16px/1.4 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  color: var(--ink);
+  background: var(--bg);
+}
+
+main { max-width: 480px; margin: 0 auto; padding: 0 16px 40px; }
+
+header { text-align: center; }
+
+.banner {
+  display: block;
+  width: calc(100% + 32px);
+  margin: 0 -16px;
+  aspect-ratio: 3 / 1;
+  object-fit: cover;
+  border-bottom: 3px solid var(--ink);
+}
+@media (min-width: 512px) {
+  .banner { margin-top: 16px; border: 3px solid var(--ink); border-radius: var(--radius); }
+}
+
+.avatar {
+  width: 104px;
+  height: 104px;
+  margin-top: -52px;
+  border-radius: 50%;
+  border: 4px solid var(--paper);
+  box-shadow: 0 0 0 3px var(--ink);
+  position: relative;
+}
+
+h1 {
+  margin: 10px 0 0;
+  font: 700 30px/1.1 Georgia, "Times New Roman", serif;
+  letter-spacing: 0.5px;
+  color: var(--ink);
+}
+.handle { margin: 2px 0 0; opacity: 0.7; font-size: 14px; }
+.bio { margin: 10px auto 14px; max-width: 34ch; }
+.bio a { color: var(--ink); }
+
+/* The row of small round icons under the bio */
+.socials { display: flex; justify-content: center; flex-wrap: wrap; gap: 12px; margin-bottom: 24px; }
+.social { display: block; text-decoration: none; border-radius: 50%; transition: transform 0.12s; }
+.social:hover, .social:focus-visible { transform: translateY(-2px) scale(1.08); }
+.social:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+.social .icon { border-color: var(--paper); box-shadow: 0 0 0 2px var(--ink); }
+
+#cards { display: grid; gap: 14px; }
+
+.card {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 12px 14px;
+  color: var(--ink);
+  text-decoration: none;
+  background: var(--paper);
+  border: 3px solid var(--ink);
+  border-radius: var(--radius);
+  box-shadow: 0 5px 0 var(--ink);
+  transition: transform 0.12s, box-shadow 0.12s;
+}
+.card:hover, .card:focus-visible { transform: translateY(-2px); box-shadow: 0 7px 0 var(--ink); }
+.card:active { transform: translateY(3px); box-shadow: 0 2px 0 var(--ink); }
+.card:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+
+.icon {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 2px solid var(--ink);
+  background: var(--ink);
+  color: #fff;
+  font-weight: 800;
+  font-size: 18px;
+}
+.icon i { font-size: 21px; }
+
+.words { display: grid; text-align: left; }
+.title { font-weight: 800; font-size: 17px; }
+.text { font-size: 14px; opacity: 0.8; }
+.tag {
+  justify-self: start;
+  margin-bottom: 4px;
+  padding: 1px 8px;
+  border-radius: 99px;
+  background: var(--gold);
+  border: 2px solid var(--ink);
+  font-size: 12px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* The big card of a video */
+.card.video { display: block; padding: 0; overflow: hidden; }
+.card.video .shot { display: block; position: relative; border-bottom: 3px solid var(--ink); }
+.card.video img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+.card.video .icon {
+  position: absolute;
+  right: 10px;
+  bottom: 10px;
+  width: 48px;
+  height: 48px;
+  background: #d8402f;
+  border-width: 3px;
+}
+.card.video .icon i { font-size: 20px; margin-left: 3px; }
+.card.video .words { padding: 12px 14px 14px; }
+.card.video .title { font: 700 21px/1.2 Georgia, "Times New Roman", serif; }
+
+footer { margin-top: 28px; text-align: center; font-size: 12px; opacity: 0.75; }
+
+@media (prefers-reduced-motion: reduce) { .card, .social { transition: none; } }
