@@ -1,4 +1,4 @@
-# Magpie Stories: the links page
+# Magpie Fanfic: the links page
 
 One page with all the links of Magpie, as on Linktree. It is plain HTML, CSS and JS. It has no build step and it loads nothing from other sites.
 

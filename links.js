@@ -8,7 +8,7 @@
 // - socials is the row of small round icons under the bio. Its order is the order in the list, and an empty url hides one.
 // - color: the color of the round icon.
 window.MAGPIE = {
-  name: "Magpie Stories",
+  name: "Magpie Fanfic",
   handle: "@magpiefanfic",
   bio: "I'm rewriting Harry Potter with a girl Malfoy. All of it. It was meant to be ten minutes, and then bed.",
   avatar: "img/avatar.jpg",
@@ -61,5 +61,5 @@ window.MAGPIE = {
     },
   ],
 
-  footer: "Magpie Stories is a fan project. It is not connected to J.K. Rowling, Warner Bros. or HBO.",
+  footer: "Magpie Fanfic is a fan project. It is not connected to J.K. Rowling, Warner Bros. or HBO.",
 };
