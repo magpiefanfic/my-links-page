@@ -41,11 +41,11 @@ Each commit in that repository has the author "Magpie Fanfic" with the private G
 
 1. Push: `git push -u origin main` (sign in as `magpiefanfic` when git asks).
 2. In the repository on GitHub: **Settings > Pages**. Under "Build and deployment", set **Source** to "Deploy from a branch". Set **Branch** to `main` and the folder to `/ (root)`. Save.
-3. The page is at `https://magpiefanfic.github.io/my-links-page/`. The first publish can take up to 10 minutes.
+3. The page is at `https://magpiefanfic.com/`. The file `CNAME` holds the domain: do not delete it. The old address `https://magpiefanfic.github.io/my-links-page/` sends the visitor to the domain. A publish can take up to 10 minutes.
 
 After a change: edit `links.js`, then `git commit -am "Update links"` and `git push`.
 
 ## After the first publish
 
-- In `index.html`, change `og:image` to the full address of the banner (`https://magpiefanfic.github.io/my-links-page/img/banner.jpg`, or the address on your own domain). Then the preview picture shows when somebody shares the link.
+- The DNS of the domain is at GoDaddy: four `A` records for `@` (`185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`) and a `CNAME` record for `www` to `magpiefanfic.github.io`.
 - Put the address of the page in the bio of each account.

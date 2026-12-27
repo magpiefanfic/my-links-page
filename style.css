@@ -28,7 +28,7 @@ header { text-align: center; }
   display: block;
   width: calc(100% + 32px);
   margin: 0 -16px;
-  aspect-ratio: 3 / 1;
+  aspect-ratio: 21 / 9;
   object-fit: cover;
   border-bottom: 3px solid var(--ink);
 }
@@ -39,7 +39,7 @@ header { text-align: center; }
 .avatar {
   width: 104px;
   height: 104px;
-  margin-top: -52px;
+  margin-top: 16px;
   border-radius: 50%;
   border: 4px solid var(--paper);
   box-shadow: 0 0 0 3px var(--ink);
