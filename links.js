@@ -75,5 +75,16 @@ window.MAGPIE = {
     },
   ],
 
+  // The Books tab. One row for each book: the cover, the words and a play button. The row opens the url.
+  books: [
+    {
+      tag: "Book One",
+      title: "Draconia Malfoy and the Old Red Stone",
+      text: "The audiobook. Twenty chapters, about eleven hours. Free, on Patreon.",
+      url: "https://www.patreon.com/collection/2592237?view=condensed",
+      cover: "img/book-1-cover.jpg",
+    },
+  ],
+
   footer: "Magpie Fanfic is a fan project. It is not connected to J.K. Rowling, Warner Bros. or HBO.",
 };

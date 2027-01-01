@@ -3,12 +3,19 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Magpie Fanfic</title>
-  <meta name="description" content="I'm rewriting Harry Potter with a girl Malfoy. All of it. Videos, audiobooks and where to find me.">
-  <meta property="og:title" content="Magpie Fanfic">
-  <meta property="og:description" content="I'm rewriting Harry Potter with a girl Malfoy. All of it.">
+  <title>Magpie Fanfic | Harry Potter, rewritten with a girl Malfoy</title>
+  <meta name="description" content="Magpie Fanfic is a fan rewrite of all seven Harry Potter books with Draconia Malfoy, a girl Malfoy. Watch the videos, read Book One as a free epub, or listen to the free audiobook.">
+  <link rel="canonical" href="https://magpiefanfic.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Magpie Fanfic">
+  <meta property="og:title" content="Magpie Fanfic | Harry Potter, rewritten with a girl Malfoy">
+  <meta property="og:description" content="Magpie Fanfic is a fan rewrite of all seven Harry Potter books with Draconia Malfoy, a girl Malfoy. Watch the videos, read Book One as a free epub, or listen to the free audiobook.">
   <meta property="og:image" content="https://magpiefanfic.com/img/banner.jpg">
+  <meta property="og:image:width" content="1400">
+  <meta property="og:image:height" content="600">
+  <meta property="og:image:alt" content="The words Magpie Fanfic between two drawings of Magpie, a woman in a hood and a striped scarf">
   <meta property="og:url" content="https://magpiefanfic.com/">
+  <meta name="twitter:card" content="summary_large_image">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" type="image/png" href="img/favicon.png">
   <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
@@ -17,17 +24,95 @@
   <link rel="stylesheet" href="fontawesome/css/brands.min.css">
   <link rel="stylesheet" href="fontawesome/css/solid.min.css">
   <link rel="stylesheet" href="style.css">
+  <!-- For search engines and AI agents. If a link or the book changes, change it here, in the noscript list below and in llms.txt. -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://magpiefanfic.com/#site",
+      "url": "https://magpiefanfic.com/",
+      "name": "Magpie Fanfic",
+      "description": "Magpie Fanfic is a fan rewrite of all seven Harry Potter books with Draconia Malfoy, a girl Malfoy. Watch the videos, read Book One as a free epub, or listen to the free audiobook.",
+      "inLanguage": "en",
+      "publisher": {
+        "@id": "https://magpiefanfic.com/#magpie"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://magpiefanfic.com/#magpie",
+      "name": "Magpie Fanfic",
+      "url": "https://magpiefanfic.com/",
+      "logo": "https://magpiefanfic.com/img/apple-touch-icon.png",
+      "image": "https://magpiefanfic.com/img/banner.jpg",
+      "description": "A fan project: a rewrite of the Harry Potter books with a girl Malfoy, and a YouTube channel about it. The voice, the audiobook and the pictures are made with AI. Not connected to J.K. Rowling, Warner Bros. or HBO.",
+      "sameAs": [
+        "https://www.youtube.com/@MagpieFanfic",
+        "https://www.patreon.com/MagpieFanfic",
+        "https://www.tiktok.com/@magpiefanfic",
+        "https://www.threads.com/@magpiefanfic"
+      ]
+    },
+    {
+      "@type": "Book",
+      "@id": "https://magpiefanfic.com/#book-1",
+      "name": "Draconia Malfoy and the Old Red Stone",
+      "position": 1,
+      "genre": "Fan fiction",
+      "inLanguage": "en",
+      "isAccessibleForFree": true,
+      "author": {
+        "@id": "https://magpiefanfic.com/#magpie"
+      },
+      "image": "https://magpiefanfic.com/img/book-1-cover.jpg",
+      "description": "Book One of a fan rewrite of Harry Potter in which Draco Malfoy is a girl, Draconia. Twenty chapters. Free to read and to listen to.",
+      "workExample": [
+        {
+          "@type": "Book",
+          "bookFormat": "https://schema.org/EBook",
+          "name": "Draconia Malfoy and the Old Red Stone (epub and m4b files)",
+          "url": "https://www.patreon.com/MagpieFanfic/posts/book-one-in-one-180086851",
+          "isAccessibleForFree": true
+        },
+        {
+          "@type": "Audiobook",
+          "name": "Draconia Malfoy and the Old Red Stone (audiobook, as a podcast)",
+          "url": "https://www.patreon.com/collection/2592237?view=condensed",
+          "duration": "PT11H22M",
+          "isAccessibleForFree": true
+        }
+      ]
+    }
+  ]
+}
+  </script>
 </head>
 <body>
   <main>
     <header>
-      <img id="banner" class="banner" alt="">
-      <p id="bio" class="bio"></p>
-      <nav id="socials" class="socials" aria-label="Social media"></nav>
+      <h1><img id="banner" class="banner" src="img/banner.jpg" width="1400" height="600" alt="Magpie Fanfic"></h1>
+      <p id="bio" class="bio">I'm rewriting Harry Potter with a girl Malfoy. All of it. It was meant to be ten minutes, and then bed.</p>
+      <nav aria-label="Social media"><ul id="socials" class="socials"></ul></nav>
     </header>
-    <nav id="cards" aria-label="Links"></nav>
-    <noscript><p class="bio"><a href="https://youtu.be/DuylL5yA44I">Watch video one on YouTube</a></p></noscript>
-    <footer id="footer"></footer>
+    <div class="tabs" role="tablist" aria-label="Sections">
+      <button type="button" role="tab" id="tab-links" aria-controls="panel-links" aria-selected="true">Links</button>
+      <button type="button" role="tab" id="tab-books" aria-controls="panel-books" aria-selected="false" tabindex="-1">Books</button>
+    </div>
+    <section id="panel-links" role="tabpanel" aria-labelledby="tab-links"><ul id="cards"></ul></section>
+    <section id="panel-books" role="tabpanel" aria-labelledby="tab-books" hidden><ul id="books"></ul></section>
+    <noscript>
+      <ul>
+        <li><a href="https://www.youtube.com/@MagpieFanfic">YouTube: the videos</a></li>
+        <li><a href="https://www.patreon.com/collection/2592237?view=condensed">Book One, Draconia Malfoy and the Old Red Stone: the free audiobook, as a podcast</a></li>
+        <li><a href="https://www.patreon.com/MagpieFanfic/posts/book-one-in-one-180086851">Book One as files: a free epub and a free m4b</a></li>
+        <li><a href="https://www.patreon.com/MagpieFanfic">Patreon</a></li>
+        <li><a href="https://www.tiktok.com/@magpiefanfic">TikTok</a></li>
+        <li><a href="https://www.threads.com/@magpiefanfic">Threads</a></li>
+      </ul>
+    </noscript>
+    <footer id="footer">Magpie Fanfic is a fan project. It is not connected to J.K. Rowling, Warner Bros. or HBO.</footer>
   </main>
   <script src="links.js"></script>
   <script src="latest.js"></script>
