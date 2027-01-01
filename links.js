@@ -14,11 +14,10 @@ window.MAGPIE = {
   banner: "img/banner.jpg",
 
   socials: [
+    { name: "Patreon", url: "https://www.patreon.com/MagpieFanfic", icon: "fa-brands fa-patreon", color: "#e8833a" },
     { name: "YouTube", url: "https://www.youtube.com/@MagpieFanfic", icon: "fa-brands fa-youtube", color: "#d8402f" },
     { name: "TikTok", url: "https://www.tiktok.com/@magpiefanfic", icon: "fa-brands fa-tiktok", color: "#1f8f88" },
     { name: "Threads", url: "https://www.threads.com/@magpiefanfic", icon: "fa-brands fa-threads", color: "#3b3250" },
-    { name: "X", url: "https://x.com/magpiefanfic", icon: "fa-brands fa-x-twitter", color: "#1c1c1c" },
-    { name: "Patreon", url: "https://www.patreon.com/MagpieFanfic", icon: "fa-brands fa-patreon", color: "#e8833a" },
   ],
 
   cards: [
