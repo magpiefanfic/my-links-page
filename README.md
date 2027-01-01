@@ -15,6 +15,7 @@ To see it, open `index.html` in a browser.
 | Hide a card | Make its `url` empty: `url: ""` |
 | Change the row of small icons under the bio | The `socials` list. It works as the cards: the order of the list, and an empty `url` hides one |
 | Add a card | Copy a card, and change its values |
+| Add a big card with a picture | Give the card an `image` (960 pixels wide, 16:9, in `img/`). With `type: "video"` it also gets the play button |
 | Change the first video | Change `url`, `title`, `text` and `image` of the card with `type: "video"`. Put the new picture in `img/` (960 pixels wide, 16:9) |
 | Change an icon | `icon` is a Font Awesome class, such as `"fa-brands fa-youtube"` or `"fa-solid fa-heart"`. Find the names on https://fontawesome.com/search?ic=free. One or two letters also work. `color` is the color of the circle |
 | Change the name, the bio or the footer | The values at the top and the bottom of the file |
@@ -25,6 +26,7 @@ Other files:
 |---|---|
 | `style.css` | The look. The colors are at the top |
 | `app.js` | Builds the page from `links.js`. No change is necessary here |
+| `img/book-1.jpg` | The picture of the Book One card |
 | `img/avatar.jpg` | The profile picture (the gold one, 400 pixels) |
 | `img/banner.jpg` | The picture at the top (the X banner, 3:1) |
 | `img/video-1.jpg` | The picture of the video card (thumbnail 3) |

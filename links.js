@@ -2,7 +2,7 @@
 //
 // - The order of the cards on the page is the order in this list. Move a card up or down to change its position.
 // - A card with an empty url ("") is not shown. Fill in the url to show it.
-// - type "video" makes the big card with a picture. All other cards are the small ones.
+// - A card with an image is a big card with a picture. type "video" adds the play button. All other cards are the small ones.
 // - icon: a Font Awesome class, such as "fa-brands fa-youtube" or "fa-solid fa-heart". Find the names on
 //   https://fontawesome.com/search?ic=free (free icons only: brands and solid). One or two letters also work.
 // - socials is the row of small round icons under the bio. Its order is the order in the list, and an empty url hides one.
@@ -30,6 +30,20 @@ window.MAGPIE = {
       text: "Now I'm rewriting all seven books. Video one, 14 minutes.",
       url: "https://youtu.be/DuylL5yA44I",
       image: "img/video-1.jpg",
+    },
+    {
+      tag: "Book One",
+      title: "The whole book, in one piece",
+      text: "An epub to read, an audiobook to listen to. Both free.",
+      url: "https://www.patreon.com/MagpieFanfic/posts/book-one-in-one-180086851",
+      image: "img/book-1.jpg",
+    },
+    {
+      title: "The audiobook, as a podcast",
+      text: "Book One, one chapter at a time. Also free.",
+      url: "https://www.patreon.com/collection/2592237?view=condensed",
+      icon: "fa-solid fa-podcast",
+      color: "#1f8f88",
     },
     {
       title: "Patreon",

@@ -22,16 +22,17 @@
   }
 
   function card(c) {
-    var a = el("a", "card" + (c.type === "video" ? " video" : ""));
+    var a = el("a", "card" + (c.image ? " video" : "")); // a card with an image is a big card
     a.href = c.url;
     a.target = "_blank";
     a.rel = "noopener";
-    if (c.type === "video") {
+    if (c.image) {
       var shot = el("span", "shot");
       var img = el("img");
       img.src = c.image;
       img.alt = "";
-      shot.append(img, icon("fa-solid fa-play"));
+      shot.append(img);
+      if (c.type === "video") shot.append(icon("fa-solid fa-play"));
       a.append(shot);
     } else {
       var badge = icon(c.icon);
