@@ -64,6 +64,12 @@ h1 {
 .social .icon { border-color: var(--paper); box-shadow: 0 0 0 2px var(--ink); }
 
 #cards { display: grid; gap: 14px; }
+/* Desktop: the cards are in two columns. The header stays narrow. */
+@media (min-width: 900px) {
+  main { max-width: 920px; }
+  header, footer { max-width: 448px; margin-left: auto; margin-right: auto; }
+  #cards { grid-template-columns: 1fr 1fr; }
+}
 
 .card {
   display: flex;
