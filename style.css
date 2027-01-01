@@ -1,6 +1,6 @@
 /* Colors and sizes. Change them here. */
 :root {
-  --bg: #f4c22f; /* the gold at the edge of the profile picture. Change it here and in "theme-color" in index.html */
+  --bg: #ffffff; /* the white of the banner. Change it here and in "theme-color" in index.html */
   --paper: #f6ecd2;
   --ink: #1d1712;
   --gold: #f2c230;
@@ -24,26 +24,16 @@ main { max-width: 480px; margin: 0 auto; padding: 0 16px 40px; }
 
 header { text-align: center; }
 
+/* The banner: the full width on a phone, 70% of the window on a desktop. No border: the page has its color. */
 .banner {
   display: block;
-  width: calc(100% + 32px);
-  margin: 0 -16px;
+  width: 100vw;
+  margin-left: calc(50% - 50vw);
   aspect-ratio: 21 / 9;
   object-fit: cover;
-  border-bottom: 3px solid var(--ink);
 }
-@media (min-width: 512px) {
-  .banner { margin-top: 16px; border: 3px solid var(--ink); border-radius: var(--radius); }
-}
-
-.avatar {
-  width: 104px;
-  height: 104px;
-  margin-top: 16px;
-  border-radius: 50%;
-  border: 4px solid var(--paper);
-  box-shadow: 0 0 0 3px var(--ink);
-  position: relative;
+@media (min-width: 900px) {
+  .banner { width: 70vw; margin-left: calc(50% - 35vw); }
 }
 
 h1 {
@@ -52,7 +42,6 @@ h1 {
   letter-spacing: 0.5px;
   color: var(--ink);
 }
-.handle { margin: 2px 0 0; opacity: 0.7; font-size: 14px; }
 .bio { margin: 10px auto 14px; max-width: 34ch; }
 .bio a { color: var(--ink); }
 

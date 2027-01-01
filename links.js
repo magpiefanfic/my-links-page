@@ -9,9 +9,7 @@
 // - color: the color of the round icon.
 window.MAGPIE = {
   name: "Magpie Fanfic",
-  handle: "@magpiefanfic",
   bio: "I'm rewriting Harry Potter with a girl Malfoy. All of it. It was meant to be ten minutes, and then bed.",
-  avatar: "img/avatar.jpg",
   banner: "img/banner.jpg",
 
   socials: [

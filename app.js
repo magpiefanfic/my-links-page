@@ -48,9 +48,7 @@
 
   document.title = M.name;
   document.getElementById("banner").src = M.banner;
-  document.getElementById("avatar").src = M.avatar;
   document.getElementById("name").textContent = M.name;
-  document.getElementById("handle").textContent = M.handle;
   document.getElementById("bio").textContent = M.bio;
   document.getElementById("footer").textContent = M.footer;
   var row = document.getElementById("socials");

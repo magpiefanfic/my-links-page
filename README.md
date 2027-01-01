@@ -27,7 +27,7 @@ Other files:
 | `style.css` | The look. The colors are at the top |
 | `app.js` | Builds the page from `links.js`. No change is necessary here |
 | `img/podcast-1.jpg` | The picture of the podcast card |
-| `img/avatar.jpg` | The profile picture (the gold one, 400 pixels) |
+| `img/avatar.jpg` | A browser tab icon. The page does not show it |
 | `img/banner.jpg` | The picture at the top (the X banner, 3:1) |
 | `img/video-1.jpg` | The picture of the video card (thumbnail 3) |
 | `fontawesome/` | The icon font: three CSS files and two font files |
