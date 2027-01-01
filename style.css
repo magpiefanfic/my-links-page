@@ -36,17 +36,14 @@ header { text-align: center; }
   .banner { width: 70vw; margin-left: calc(50% - 35vw); }
 }
 
-h1 {
-  margin: 10px 0 0;
-  font: 700 30px/1.1 Georgia, "Times New Roman", serif;
-  letter-spacing: 0.5px;
-  color: var(--ink);
-}
-.bio { margin: 10px auto 14px; max-width: 34ch; }
+/* The line under the banner, in a font like the banner's lettering. The negative margin puts it close to the drawing. */
+@font-face { font-family: "Berkshire Swash"; src: url(fonts/BerkshireSwash-Regular.ttf); font-display: swap; }
+.bio { margin: -4px auto 16px; max-width: 30ch; font: 22px/1.25 "Berkshire Swash", Georgia, serif; color: var(--ink); }
+@media (min-width: 900px) { .bio { margin-top: -22px; font-size: 27px; } }
 .bio a { color: var(--ink); }
 
 /* The row of small round icons under the bio */
-.socials { display: flex; justify-content: center; flex-wrap: wrap; gap: 12px; margin-bottom: 24px; }
+.socials { display: flex; justify-content: center; flex-wrap: wrap; gap: 12px; margin-bottom: 20px; }
 .social { display: block; text-decoration: none; border-radius: 50%; transition: transform 0.12s; }
 .social:hover, .social:focus-visible { transform: translateY(-2px) scale(1.08); }
 .social:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
@@ -56,7 +53,7 @@ h1 {
 /* Desktop: the cards are in two columns. The header stays narrow. */
 @media (min-width: 900px) {
   main { max-width: 920px; }
-  header, footer { max-width: 448px; margin-left: auto; margin-right: auto; }
+  header, footer { max-width: 560px; margin-left: auto; margin-right: auto; }
   #cards { grid-template-columns: 1fr 1fr; }
 }
 

@@ -16,7 +16,7 @@ To see it, open `index.html` in a browser.
 | Change the row of small icons under the bio | The `socials` list. It works as the cards: the order of the list, and an empty `url` hides one |
 | Add a card | Copy a card, and change its values |
 | Add a big card with a picture | Give the card an `image` (960 pixels wide, 16:9, in `img/`). With `type: "video"` it also gets the play button |
-| Change the first video | Change `url`, `title`, `text` and `image` of the card with `type: "video"`. Put the new picture in `img/` (960 pixels wide, 16:9) |
+| Change the first video | No action. The card with `latest: true` shows the newest long video of the channel (no Shorts). The workflow `.github/workflows/latest-video.yml` runs `.github/latest-video.mjs` each hour and commits `latest.js` and `img/latest.jpg` when the video changed. To update it immediately: the "Actions" tab on GitHub, "Latest video", "Run workflow". `tag` and `text` of the card stay as in `links.js` |
 | Change an icon | `icon` is a Font Awesome class, such as `"fa-brands fa-youtube"` or `"fa-solid fa-heart"`. Find the names on https://fontawesome.com/search?ic=free. One or two letters also work. `color` is the color of the circle |
 | Change the name, the bio or the footer | The values at the top and the bottom of the file |
 
@@ -29,7 +29,9 @@ Other files:
 | `img/podcast-1.jpg` | The picture of the podcast card |
 | `img/avatar.jpg` | A browser tab icon. The page does not show it |
 | `img/banner.jpg` | The picture at the top (the X banner, 3:1) |
-| `img/video-1.jpg` | The picture of the video card (thumbnail 3) |
+| `img/video-1.jpg` | The picture of the video card if `latest.js` is not there |
+| `latest.js`, `img/latest.jpg` | The newest video. The workflow writes them. Do not edit |
+| `fonts/` | Berkshire Swash, the font of the line under the banner. Its license is `fonts/OFL.txt` |
 | `fontawesome/` | The icon font: three CSS files and two font files |
 | `.nojekyll` | Tells GitHub Pages to publish the files as they are |
 

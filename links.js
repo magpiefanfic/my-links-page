@@ -5,6 +5,7 @@
 // - A card with an image is a big card with a picture. type "video" adds the play button. All other cards are the small ones.
 // - icon: a Font Awesome class, such as "fa-brands fa-youtube" or "fa-solid fa-heart". Find the names on
 //   https://fontawesome.com/search?ic=free (free icons only: brands and solid). One or two letters also work.
+// - latest: true on a card makes it the newest video of the YouTube channel. A workflow updates it each hour (see README.md).
 // - socials is the row of small round icons under the bio. Its order is the order in the list, and an empty url hides one.
 // - color: the color of the round icon.
 window.MAGPIE = {
@@ -23,9 +24,10 @@ window.MAGPIE = {
   cards: [
     {
       type: "video",
-      tag: "Start here",
+      latest: true, // latest.js replaces url, title and image with the newest video of the channel. These are the fallback.
+      tag: "New video",
       title: "I was going to write her one scene",
-      text: "Now I'm rewriting all seven books. Video one, 14 minutes.",
+      text: "The newest one, straight from the channel.",
       url: "https://youtu.be/DuylL5yA44I",
       image: "img/video-1.jpg",
     },

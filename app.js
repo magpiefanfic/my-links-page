@@ -48,7 +48,6 @@
 
   document.title = M.name;
   document.getElementById("banner").src = M.banner;
-  document.getElementById("name").textContent = M.name;
   document.getElementById("bio").textContent = M.bio;
   document.getElementById("footer").textContent = M.footer;
   var row = document.getElementById("socials");
@@ -66,5 +65,8 @@
     row.append(a);
   });
   var list = document.getElementById("cards");
-  M.cards.forEach(function (c) { if (c.url) list.append(card(c)); });
+  M.cards.forEach(function (c) {
+    if (c.latest && window.MAGPIE_LATEST) Object.assign(c, window.MAGPIE_LATEST);
+    if (c.url) list.append(card(c));
+  });
 })();

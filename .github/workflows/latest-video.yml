@@ -1,0 +1,26 @@
+# Each hour: find the newest long video of the channel. If it changed, commit latest.js and img/latest.jpg.
+name: Latest video
+on:
+  schedule:
+    - cron: "17 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: latest-video
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node .github/latest-video.mjs
+      - name: Commit if the video changed
+        run: |
+          git add latest.js img/latest.jpg
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Latest video"
+          git push
